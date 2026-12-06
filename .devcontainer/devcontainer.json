@@ -1,6 +1,6 @@
 {
     "name": "UKHO Tides",
-    "image": "mcr.microsoft.com/vscode/devcontainers/python:3.10",
+    "image": "mcr.microsoft.com/vscode/devcontainers/python:3.13",
     "customizations": {
         "vscode": {
             "settings": {
